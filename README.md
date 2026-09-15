@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/c202176c-3d6a-4fb4-a03b-0334c9e9733b
 
 ## 🚀 Overview
 
-**GeoLLM** is an advanced geospatial analysis platform designed to democratize satellite data analysis through natural language queries. The platform intelligently routes user queries to appropriate analysis services (satellite imagery, document retrieval, or web search) and provides interactive visualizations of geospatial data.
+**GeoLLM**  is an advanced geospatial analysis platform designed to democratize satellite data analysis through natural language queries. The platform intelligently routes user queries to appropriate analysis services (satellite imagery, document retrieval, or web search) and provides interactive visualizations of geospatial data.
 
 ### What Can GeoLLM Do?
 
