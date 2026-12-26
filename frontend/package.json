@@ -15,7 +15,7 @@
     "framer-motion": "^12.23.24",
     "intro.js": "^8.3.2",
     "maplibre-gl": "^5.6.2",
-    "next": "15.4.5",
+    "next": "15.4.10",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "react-icons": "^5.5.0",
